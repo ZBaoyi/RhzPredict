@@ -7,7 +7,7 @@ RhzPredict is an XGBoost-based tool for predicting rhizome occurrence from SNP g
 Python 3.10 or later is required. Clone the GitHub repository and change to the project root:
 
 ```bash
-git clone https://github.com/chenrf0407/RhzPredict.git
+git clone https://github.com/ZBaoyi/RhzPredict.git
 cd RhzPredict
 ```
 
